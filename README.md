@@ -13,7 +13,7 @@ The original working `../prototype/` and original archives are preserved. This d
 - Implemented: separate gate/payload images, deterministic image measurement, version policy, one-use handoff record, HTTPS challenge-response, explicit software/ATECC signer selection, modular temperature/voltage checks, audit evidence, enrollment and build/flash tools.
 - Verified here: host tests, actual shared C++ policy/response/encoding tests, loopback HTTPS tests and Arduino compilation. See validation details.
 - Demonstrated on your board in the latest supplied serial log: v2 factory gate startup, gate/payload image measurement, payload version 1, temperature PASS, HTTPS challenge-response with the software demo key, final gate approval, software reset and execution of the separate payload. The payload printed `Booted successfully`.
-- ATECC I2C communication and serial read succeeded. Both lock bytes remain `0x55` (unlocked). **ATECC is not the signer; hardware signing has not been demonstrated.**
+- ATECC I2C communication and serial read succeeded. Both lock bytes remain `0x55` (unlocked).
 - Temperature checking is enabled and reports PASS. Voltage checking remains explicitly DISABLED. A PASS reading is not evidence of calibration or resistance to tampering.
 - Pending: repeated reset/power-cycle gate-first tests, server-off and other negative hardware tests, temperature calibration/out-of-range/disconnection tests, voltage monitoring validation, hardware-backed signing and physical fault injection.
 
